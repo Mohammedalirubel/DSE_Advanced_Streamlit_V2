@@ -1,0 +1,401 @@
+Trading_Code,Company_Name,Sector,Instrument_Type,Face_Value,Latest_EPS,Latest_PE,Latest_NAV,Snapshot_Date
+1JANATAMF,First Janata Bank Mutual Fund,MutFund,Equity,10,-2.24,0.0,7.54,2026-12-20
+1STPRIMFMF,Prime Finance First Mutual Fund,MutFund,Equity,10,-0.53,0.0,8.59,2026-12-20
+AAMRANET,aamra networks limited,IT,Equity,10,2.46,8.3739837398374,37.01,2026-12-20
+AAMRATECH,aamra technologies limited,IT,Equity,10,-0.12,0.0,21.73,2026-12-20
+ABB1STMF,AB Bank 1st Mutual fund,MutFund,Equity,10,-2.0,0.0,8.07,2026-12-20
+ABBANK,AB Bank PLC.,Bank,Equity,10,-43.42,0.0,-36.24,2026-12-20
+ACFL,Aman Cotton Fibrous PLC.,Textile,Equity,10,0.21,117.61904761904762,33.63,2026-12-20
+ACIFORMULA,ACI Formulations PLC,PharmaChem,Equity,10,7.85,16.929936305732486,75.51,2026-12-20
+ACI,Advanced Chemical Industries PLC,PharmaChem,Equity,10,-7.4,0.0,91.64,2026-12-20
+ACMELAB,The ACME Laboratories Limited,PharmaChem,Equity,10,11.48,6.7073170731707314,126.37,2026-12-20
+ACMEPL,ACME Pesticides Limited,PharmaChem,Equity,10,-1.14,0.0,16.41,2026-12-20
+ACTIVEFINE,Active Fine Chemicals Limited,PharmaChem,Equity,10,0.11,39.090909090909086,22.07,2026-12-20
+ADNTEL,ADN Telecom Limited,IT,Equity,10,2.29,26.637554585152838,34.11,2026-12-20
+ADVENT,Advent Pharma Limited,PharmaChem,Equity,10,0.72,18.75,16.43,2026-12-20
+AFCAGRO,AFC Agro Biotech Ltd.,PharmaChem,Equity,10,0.22,26.81818181818182,18.19,2026-12-20
+AFTABAUTO,Aftab Automobiles Limited,Engineering,Equity,10,-1.37,0.0,47.57,2026-12-20
+AGNISYSL,Agni Systems PLC.,IT,Equity,10,0.81,34.81481481481481,16.95,2026-12-20
+AGRANINS,Agrani Insurance PLC.,Insurance,Equity,10,0.18,212.77777777777777,19.42,2026-12-20
+AIL,Alif Industries Limited,Textile,Equity,10,2.36,10.508474576271187,24.56,2026-12-20
+AL-HAJTEX,Al-Haj Textile Mills Limited,Textile,Equity,10,-1.64,0.0,16.38,2026-12-20
+ALARABANK,Al-Arafah Islami Bank PLC.,Bank,Equity,10,0.74,19.864864864864863,21.16,2026-12-20
+ALIF,Alif Manufacturing Company Ltd.,Textile,Equity,10,0.33,13.03030303030303,15.15,2026-12-20
+ALLTEX,Alltex Industries Ltd.,Textile,Equity,10,-0.18,0.0,24.77,2026-12-20
+AMANFEED,Aman Feed PLC.,Misc,Equity,10,0.22,129.0909090909091,28.03,2026-12-20
+AMBEEPHA,Ambee Pharmaceuticals PLC,PharmaChem,Equity,10,2.21,316.65158371040724,13.47,2026-12-20
+AMCL(PRAN),Agricultural Marketing Company Ltd. (Pran),FoodAllied,Equity,10,5.01,41.71656686626746,92.88,2026-12-20
+ANLIMAYARN,Anlimayarn Dyeing Ltd.,Textile,Equity,10,-2.99,0.0,5.63,2026-12-20
+ANWARGALV,Anwar Galvanizing Ltd.,Engineering,Equity,10,-12.32,0.0,1.38,2026-12-20
+AOL,Associated Oxygen Limited,FuelPower,Equity,10,1.67,8.44311377245509,18.56,2026-12-20
+APEXFOODS,Apex Foods Limited,FoodAllied,Equity,10,14.21,28.212526389866287,241.97,2026-12-20
+APEXFOOT,Apex Footwear Limited,Tannery,Equity,10,7.91,20.74589127686473,355.25,2026-12-20
+APEXSPINN,Apex Spinning & Knitting Mills Limited,Textile,Equity,10,3.38,131.301775147929,78.81,2026-12-20
+APEXTANRY,Apex Tannery Limited,Tannery,Equity,10,-14.62,0.0,30.19,2026-12-20
+APOLOISPAT,Appollo Ispat Complex Limited,Engineering,Equity,10,-0.82,0.0,0.7,2026-12-20
+ARAMITCEM,Aramit Cement Limited,Cement,Equity,10,-14.47,0.0,-18.9,2026-12-20
+ARAMIT,Aramit Limited,Misc,Equity,10,2.09,78.3732057416268,136.1,2026-12-20
+ARGONDENIM,Argon Denims Limited,Textile,Equity,10,1.16,20.431034482758623,24.6,2026-12-20
+ASIAINS,Asia Insurance PLC.,Insurance,Equity,10,2.09,29.043062200956943,30.55,2026-12-20
+ASIAPACINS,Asia Pacific General Insurance PLC,Insurance,Equity,10,2.51,22.390438247011954,25.29,2026-12-20
+ASIATICLAB,Asiatic Laboratories Limited,PharmaChem,Equity,10,2.09,60.66985645933015,54.08,2026-12-20
+ATLASBANG,Atlas Bangladesh Ltd.,Engineering,Equity,10,-1.23,0.0,121.0,2026-12-20
+AZIZPIPES,Aziz Pipes Ltd.,Engineering,Equity,10,-10.12,0.0,-47.37,2026-12-20
+BANGAS,Bangas Ltd.,FoodAllied,Equity,10,0.24,535.4166666666667,21.1,2026-12-20
+BANKASIA,Bank Asia PLC.,Bank,Equity,10,3.18,5.880503144654088,27.42,2026-12-20
+BARKAPOWER,Baraka Power Limited,FuelPower,Equity,10,0.36,30.27777777777778,22.63,2026-12-20
+BATASHOE,Bata Shoe Company (Bangladesh) Limited,Tannery,Equity,10,0.85,1060.0,188.72,2026-12-20
+BATBC,British American Tobacco Bangladesh Company Limited,FoodAllied,Equity,10,10.81,16.49398704902868,102.5,2026-12-20
+BAYLEASING,Bay Leasing & Investment Limited,Financial In,Equity,10,-6.87,0.0,-19.65,2026-12-20
+BBSCABLES,BBS Cables PLC.,Engineering,Equity,10,-5.08,0.0,22.93,2026-12-20
+BBS,Bangladesh Building Systems PLC.,Engineering,Equity,10,-0.91,0.0,10.69,2026-12-20
+BDAUTOCA,Bangladesh Autocars Ltd.,Engineering,Equity,10,0.16,1338.125,7.48,2026-12-20
+BDCOM,BDCOM Online Ltd.,IT,Equity,10,0.8,39.125,15.16,2026-12-20
+BDFINANCE,Bangladesh Finance PLC.,Financial In,Equity,10,1.19,8.487394957983193,-29.07,2026-12-20
+BDLAMPS,Bangladesh Lamps PLC,Engineering,Equity,10,1.64,121.58536585365854,61.02,2026-12-20
+BDSERVICE,Bangladesh Services Ltd.,TravelLeisur,Equity,10,-8.94,0.0,219.74,2026-12-20
+BDTHAIFOOD,BD Thai Food & Beverage Limited,FoodAllied,Equity,10,-1.64,0.0,12.41,2026-12-20
+BDTHAI,Bd.Thai Aluminium Ltd.,Engineering,Equity,10,-2.01,0.0,28.6,2026-12-20
+BDWELDING,Bangladesh Welding Electrodes Ltd.,FuelPower,Equity,10,-0.08,0.0,11.61,2026-12-20
+BEACHHATCH,Beach Hatchery Ltd.,FoodAllied,Equity,10,2.03,11.03448275862069,12.49,2026-12-20
+BEACONPHAR,Beacon Pharmaceuticals PLC,PharmaChem,Equity,10,8.41,11.105826397146254,35.83,2026-12-20
+BENGALWTL,Bengal Windsor Thermoplastics PLC.,Engineering,Equity,10,0.55,47.45454545454545,26.12,2026-12-20
+BERGERPBL,Berger Paints Bangladesh Ltd.,Misc,Equity,10,76.83,19.756605492646102,405.92,2026-12-20
+BESTHLDNG,Best Holdings PLC.,TravelLeisur,Equity,10,1.43,11.468531468531468,57.82,2026-12-20
+BEXIMCO,Bangladesh Export Import Company Ltd.,Misc,Equity,10,-0.4,0.0,95.16,2026-12-20
+BGIC,Bangladesh General Insurance Company PLC.,Insurance,Equity,10,1.51,28.807947019867548,19.54,2026-12-20
+BIFC,Bangladesh Industrial Fin. Co. Ltd.,Financial In,Equity,10,-7.38,0.0,-133.58,2026-12-20
+BNIPLC,Bangladesh National Insurance PLC,Insurance,Equity,10,4.81,35.32224532224533,31.26,2026-12-20
+BPML,Bashundhara Paper Mills Limited,PaperPrint,Equity,10,-18.98,0.0,57.82,2026-12-20
+BPPL,Baraka Patenga Power Limited,FuelPower,Equity,10,1.37,16.71532846715328,27.72,2026-12-20
+BRACBANK,BRAC Bank PLC.,Bank,Equity,10,9.12,7.423245614035089,51.56,2026-12-20
+BSCPLC,Bangladesh Submarine Cables PLC,Telecom,Equity,10,11.01,12.506811989100816,90.99,2026-12-20
+BSC,Bangladesh Shipping Corporation,Misc,Equity,10,20.1,5.343283582089552,104.84,2026-12-20
+BSRMLTD,Bangladesh Steel Re-Rolling Mills Limited,Engineering,Equity,10,23.54,4.248088360237893,186.06,2026-12-20
+BSRMSTEEL,BSRM Steels Limited,Engineering,Equity,10,19.03,5.002627430373095,106.36,2026-12-20
+BXPHARMA,Beximco Pharmaceuticals PLC.,PharmaChem,Equity,10,13.07,10.527926549349655,107.48,2026-12-20
+CAPITECGBF,Capitec Grameen Bank Growth Fund,MutFund,Equity,10,1.06,8.018867924528301,10.35,2026-12-20
+CAPMBDBLMF,CAPM BDBL Mutual Fund 01,MutFund,Equity,10,-1.15,0.0,7.66,2026-12-20
+CAPMIBBLMF,CAPM IBBL Islamic Mutual Fund,MutFund,Equity,10,-0.71,0.0,7.96,2026-12-20
+CENTRALINS,Central Insurance PLC.,Insurance,Equity,10,1.87,32.99465240641711,50.69,2026-12-20
+CENTRALPHL,Central Pharmaceuticals Limited,PharmaChem,Equity,10,-0.18,0.0,6.87,2026-12-20
+CITYBANK,City Bank PLC.,Bank,Equity,10,8.71,3.398392652123995,40.67,2026-12-20
+CITYGENINS,City Insurance PLC.,Insurance,Equity,10,3.4,41.117647058823536,23.24,2026-12-20
+CLICL,Chartered Life Insurance PLC.,Insurance,Equity,10,0.17,267.0588235294117,11.44,2026-12-20
+CNATEX,C & A Textiles Limited,Textile,Equity,10,0.19,12.105263157894736,-3.81,2026-12-20
+CONFIDCEM,Confidence Cement PLC.,Cement,Equity,10,11.23,5.583259127337489,88.68,2026-12-20
+CONTININS,Continental Insurance PLC.,Insurance,Equity,10,1.5,25.400000000000002,22.78,2026-12-20
+COPPERTECH,Coppertech Industries Limited,Engineering,Equity,10,0.71,35.774647887323944,14.32,2026-12-20
+CROWNCEMNT,Crown Cement PLC.,Cement,Equity,10,5.08,12.362204724409448,65.73,2026-12-20
+CRYSTALINS,Crystal Insurance Company Limited,Insurance,Equity,10,3.34,23.023952095808387,27.65,2026-12-20
+CVOPRL,CVO Petrochemical Refinery PLC.,FuelPower,Equity,10,4.93,27.383367139959432,31.75,2026-12-20
+DACCADYE,The Dacca Dyeing & Manufacturing Co.Ltd.,Textile,Equity,10,-5.82,0.0,25.71,2026-12-20
+DAFODILCOM,Daffodil Computers PLC.,IT,Equity,10,0.16,1158.75,12.9,2026-12-20
+DBH1STMF,DBH First Mutual Fund,MutFund,Equity,10,0.29,17.931034482758623,10.32,2026-12-20
+DBH,DBH Finance PLC.,Financial In,Equity,10,4.69,8.720682302771854,49.55,2026-12-20
+DEBARACEM,Aramit Cement Ltd.(Deb-14%),Debenture,Debt,1285,0.0,0.0,0.0,2026-12-20
+DEBBDLUGG,Bangladesh Luggage Ind. Ltd.(Deb-14%),Debenture,Debt,0,0.0,0.0,0.0,2026-12-20
+DEBBDWELD,BD Welding Electrodes Ltd.(Deb-15%),Debenture,Debt,400,0.0,0.0,0.0,2026-12-20
+DEBBDZIPP,Bangladesh Zipper Ind. Ltd.(Deb-14%),Debenture,Debt,0,0.0,0.0,0.0,2026-12-20
+DEBBXDENIM,Beximco Denims Ltd.(Deb-14%),Debenture,Debt,173,0.0,0.0,0.0,2026-12-20
+DEBBXFISH,Beximco Fisheries Ltd.(Deb-14%),Debenture,Debt,0,0.0,0.0,0.0,2026-12-20
+DEBBXKNI,Beximco Knitting Ltd.(Deb-14%),Debenture,Debt,0,0.0,0.0,0.0,2026-12-20
+DEBBXTEX,Beximco Textiles Ltd.(Deb-14%),Debenture,Debt,173,0.0,0.0,0.0,2026-12-20
+DELTALIFE,Delta Life Insurance Company Ltd.,Insurance,Equity,10,0.0,0.0,0.0,2026-12-20
+DELTASPINN,Delta Spinners Ltd.,Textile,Equity,10,0.29,25.17241379310345,14.41,2026-12-20
+DESCO,Dhaka Electricity Supply PLC,FuelPower,Equity,10,-3.15,0.0,35.33,2026-12-20
+DESHBANDHU,Deshbandhu Polymer Limited,Engineering,Equity,10,-3.93,0.0,14.54,2026-12-20
+DGIC,Desh General Insurance Company Limited,Insurance,Equity,10,0.16,245.0,11.35,2026-12-20
+DHAKABANK,Dhaka Bank PLC.,Bank,Equity,10,2.65,4.339622641509434,23.64,2026-12-20
+DHAKAINS,Dhaka Insurance Limited,Insurance,Equity,10,1.72,27.325581395348838,36.7,2026-12-20
+DOMINAGE,Dominage Steel Building Systems Limited,Engineering,Equity,10,0.05,1670.0,17.16,2026-12-20
+DOREENPWR,Doreen Power Generations and Systems Limited,FuelPower,Equity,10,3.19,13.009404388714733,52.43,2026-12-20
+DSHGARME,Desh Garments Ltd.,Textile,Equity,10,0.73,170.0,157.02,2026-12-20
+DSSL,Dragon Sweater and Spinning Limited,Textile,Equity,10,0.14,69.28571428571428,18.18,2026-12-20
+DULAMIACOT,Dulamia Cotton Spinning Mills Ltd.,Textile,Equity,10,0.25,752.0,-39.83,2026-12-20
+DUTCHBANGL,Dutch-Bangla Bank PLC.,Bank,Equity,10,9.98,5.110220440881763,62.14,2026-12-20
+EASTERNINS,Eastern Insurance PLC.,Insurance,Equity,10,2.88,22.881944444444446,50.13,2026-12-20
+EASTLAND,Eastland Insurance PLC.,Insurance,Equity,10,1.1,28.18181818181818,21.58,2026-12-20
+EASTRNLUB,Eastern Lubricants Blenders PLC.,FuelPower,Equity,10,43.19,32.75526742301459,209.35,2026-12-20
+EBL1STMF,EBL First Mutual Fund,MutFund,Equity,10,-1.89,0.0,7.88,2026-12-20
+EBLNRBMF,EBL NRB Mutual Fund,MutFund,Equity,10,-2.55,0.0,7.63,2026-12-20
+EBL,Eastern Bank PLC.,Bank,Equity,10,5.23,4.780114722753345,31.38,2026-12-20
+ECABLES,Eastern Cables Ltd.,Engineering,Equity,10,-4.43,0.0,339.32,2026-12-20
+EGEN,eGeneration PLC.,IT,Equity,10,0.75,30.133333333333336,23.38,2026-12-20
+EHL,Eastern Housing Limited,ServRealEst,Equity,10,8.27,9.600967351874246,89.99,2026-12-20
+EIL,Express Insurance Limited,Insurance,Equity,10,1.18,33.898305084745765,19.91,2026-12-20
+EMERALDOIL,Emerald Oil Industries Ltd.,FoodAllied,Equity,10,0.73,35.75342465753425,-10.37,2026-12-20
+ENVOYTEX,Envoy Textiles Limited,Textile,Equity,10,8.24,10.873786407766989,60.33,2026-12-20
+EPGL,Energypac Power Generation PLC.,FuelPower,Equity,10,-5.5,0.0,32.86,2026-12-20
+ESQUIRENIT,Esquire Knit Composite PLC,Textile,Equity,10,0.44,51.81818181818182,65.1,2026-12-20
+ETL,Evince Textiles Limited,Textile,Equity,10,0.31,40.0,12.89,2026-12-20
+EXIM1STMF,EXIM Bank 1st Mutual Fund,MutFund,Equity,10,-1.91,0.0,8.16,2026-12-20
+EXIMBANK,Export Import (Exim) Bank of Bangladesh PLC.,Bank,Equity,10,0.18,16.666666666666668,21.82,2026-12-20
+FAMILYTEX,Familytex (BD) Limited,Textile,Equity,10,-0.15,0.0,11.48,2026-12-20
+FARCHEM,Far Chemical & Textile Ind. PLC,PharmaChem,Equity,10,0.09,204.44444444444443,32.52,2026-12-20
+FAREASTFIN,Fareast Finance & Investment Limited,Financial In,Equity,10,-5.13,0.0,-50.48,2026-12-20
+FAREASTLIF,Fareast Islami Life Insurance Co. Ltd.,Insurance,Equity,10,0.0,0.0,0.0,2026-12-20
+FASFIN,FAS Finance & Investment Limited,Financial In,Equity,10,-21.37,0.0,-125.55,2026-12-20
+FBFIF,First Bangladesh Fixed Income Fund,MutFund,Equity,10,-1.82,0.0,8.32,2026-12-20
+FEDERALINS,Federal Insurance PLC,Insurance,Equity,10,1.1,25.909090909090907,13.04,2026-12-20
+FEKDIL,Far East Knitting & Dyeing Industries PLC.,Textile,Equity,10,1.71,12.339181286549708,21.37,2026-12-20
+FINEFOODS,Fine Foods Limited,FoodAllied,Equity,10,4.18,110.00000000000001,14.65,2026-12-20
+FIRSTFIN,First Finance Limited,Financial In,Equity,10,-6.66,0.0,-46.01,2026-12-20
+FIRSTSBANK,First Security Islami Bank PLC.,Bank,Equity,10,2.85,0.6666666666666666,21.74,2026-12-20
+FORTUNE,Fortune Shoes Limited,Tannery,Equity,10,0.11,119.0909090909091,14.7,2026-12-20
+FUWANGCER,Fu-Wang Ceramic Industries Ltd.,Ceramic,Equity,10,0.11,101.81818181818181,12.0,2026-12-20
+FUWANGFOOD,Fu Wang Food Ltd.,FoodAllied,Equity,10,-0.31,0.0,2.03,2026-12-20
+GBBPOWER,GBB Power Ltd.,FuelPower,Equity,10,0.11,119.0909090909091,20.31,2026-12-20
+GEMINISEA,Gemini Sea Food PLC,FoodAllied,Equity,10,4.67,18.41541755888651,19.69,2026-12-20
+GENEXIL,Genex Infosys PLC,IT,Equity,10,2.17,15.806451612903224,22.11,2026-12-20
+GENNEXT,Generation Next Fashions Limited,Textile,Equity,10,0.07,31.428571428571427,11.88,2026-12-20
+GHAIL,Golden Harvest Agro Industries Ltd.,FoodAllied,Equity,10,-0.24,0.0,12.33,2026-12-20
+GHCL,Global Heavy Chemicals Limited,PharmaChem,Equity,10,-5.77,0.0,47.85,2026-12-20
+GIB,Global Islami Bank PLC,Bank,Equity,10,-12.62,0.0,-21.77,2026-12-20
+GLDNJMF,ICB AMCL CMSF Golden Jubilee Mutual Fund,MutFund,Equity,10,0.35,36.285714285714285,9.39,2026-12-20
+GLOBALINS,Global Insurance PLC,Insurance,Equity,10,1.29,35.03875968992248,14.83,2026-12-20
+GOLDENSON,Golden Son Ltd.,Engineering,Equity,10,-1.83,0.0,16.06,2026-12-20
+GPHISPAT,GPH Ispat Ltd.,Engineering,Equity,10,0.07,230.0,51.81,2026-12-20
+GP,Grameenphone Ltd.,Telecom,Equity,10,21.9,10.579908675799087,41.49,2026-12-20
+GQBALLPEN,GQ Ball Pen Industries Ltd.,Misc,Equity,10,0.12,5450.0,143.6,2026-12-20
+GREENDELMF,Green Delta Mutual Fund,MutFund,Equity,10,0.14,37.14285714285714,10.16,2026-12-20
+GREENDELT,Green Delta Insurance PLC.,Insurance,Equity,10,5.44,11.50735294117647,70.53,2026-12-20
+GSPFINANCE,GSP Finance Company (Bangladesh) PLC.,Financial In,Equity,10,-9.73,0.0,18.05,2026-12-20
+HAKKANIPUL,Hakkani Pulp & Paper Mills PLC.,PaperPrint,Equity,10,0.07,922.8571428571427,24.24,2026-12-20
+HAMI,Hami Industries PLC,Misc,Equity,10,-0.76,0.0,1.97,2026-12-20
+HEIDELBCEM,Heidelberg Materials Bangladesh PLC.,Cement,Equity,10,3.55,54.563380281690144,73.92,2026-12-20
+HFL,Hamid Fabrics PLC,Textile,Equity,10,0.19,51.05263157894736,37.71,2026-12-20
+HRTEX,H.R.Textile Ltd.,Textile,Equity,10,-19.67,0.0,21.43,2026-12-20
+HWAWELLTEX,Hwa Well Textiles (BD) PLC.,Textile,Equity,10,3.64,23.9010989010989,40.16,2026-12-20
+IBNSINA,The IBN SINA  Pharmaceutical Industry PLC,PharmaChem,Equity,10,25.43,12.01337003539127,144.56,2026-12-20
+IBP,Indo-Bangla Pharmaceuticals Limited,PharmaChem,Equity,10,-0.32,0.0,12.53,2026-12-20
+ICBAGRANI1,ICB AMCL First Agrani Bank Mutual Fund,MutFund,Equity,10,1.35,6.370370370370369,10.35,2026-12-20
+ICBAMCL2ND,ICB AMCL Second Mutual Fund,MutFund,Equity,10,1.47,8.70748299319728,9.55,2026-12-20
+ICBEPMF1S1,ICB Employees Provident MF 1: Scheme 1,MutFund,Equity,10,1.12,6.07142857142857,8.5,2026-12-20
+ICBIBANK,ICB Islamic Bank Limited,Bank,Equity,10,-1.22,0.0,-22.0,2026-12-20
+ICBSONALI1,ICB AMCL Sonali Bank Limited 1st Mutual Fund,MutFund,Equity,10,1.12,6.249999999999999,9.34,2026-12-20
+ICB,Investment Corporation Of Bangladesh,Financial In,Equity,10,-7.52,0.0,30.26,2026-12-20
+ICICL,Islami Commercial Insurance PLC.,Insurance,Equity,10,1.13,36.90265486725664,17.36,2026-12-20
+IDLC,IDLC Finance PLC.,Financial In,Equity,10,5.58,7.992831541218638,49.96,2026-12-20
+IFADAUTOS,IFAD Autos PLC.,Engineering,Equity,10,-0.27,0.0,35.56,2026-12-20
+IFIC,IFIC Bank PLC,Bank,Equity,10,-13.32,0.0,4.96,2026-12-20
+IFILISLMF1,IFIL Islamic Mutual Fund-1,MutFund,Equity,10,0.96,6.666666666666667,7.76,2026-12-20
+ILFSL,International Leasing & Financial Services Limited,Financial In,Equity,10,-39.01,0.0,-212.32,2026-12-20
+INDEXAGRO,Index Agro Industries Limited,Misc,Equity,10,5.52,12.010869565217392,85.74,2026-12-20
+INTECH,Intech Limited,IT,Equity,10,-0.38,0.0,-0.45,2026-12-20
+INTRACO,Intraco Refueling Station PLC,FuelPower,Equity,10,0.86,29.302325581395348,13.24,2026-12-20
+IPDC,IPDC Finance PLC.,Financial In,Equity,10,1.11,26.756756756756754,17.85,2026-12-20
+ISLAMIBANK,Islami Bank Bangladesh PLC.,Bank,Equity,10,0.85,28.11764705882353,44.52,2026-12-20
+ISLAMICFIN,Islamic Finance & Investment PLC.,Financial In,Equity,10,0.39,21.282051282051285,2.38,2026-12-20
+ISLAMIINS,Islami Insurance Bangladesh Limited,Insurance,Equity,10,3.41,19.266862170087975,22.56,2026-12-20
+ISNLTD,Information Services Network Ltd.,IT,Equity,10,-0.51,0.0,1.91,2026-12-20
+ITC,IT Consultants PLC.,IT,Equity,10,3.11,18.327974276527332,25.16,2026-12-20
+JAMUNABANK,Jamuna Bank PLC.,Bank,Equity,10,5.92,4.375,27.43,2026-12-20
+JAMUNAOIL,Jamuna Oil PLC.,FuelPower,Equity,10,58.7,2.7086882453151615,274.03,2026-12-20
+JANATAINS,Janata Insurance PLC,Insurance,Equity,10,1.1,36.54545454545455,15.07,2026-12-20
+JHRML,JMI Hospital Requisite Manufacturing Limited,PharmaChem,Equity,10,1.86,21.29032258064516,35.14,2026-12-20
+JMISMDL,JMI Syringes & Medical Devices Ltd.,PharmaChem,Equity,10,1.49,95.70469798657717,87.23,2026-12-20
+JUTESPINN,Jute Spinners Ltd.,Jute,Equity,10,-42.1,0.0,-147.44,2026-12-20
+KARNAPHULI,Karnaphuli Insurance PLC,Insurance,Equity,10,2.13,27.887323943661972,23.79,2026-12-20
+KAY&QUE,Kay & Que (Bangladesh) Ltd.,Engineering,Equity,10,9.49,39.020021074815595,101.72,2026-12-20
+KBPPWBIL,Khan Brothers PP Woven Bag Industries Limited,Misc,Equity,10,0.27,110.37037037037037,12.07,2026-12-20
+KDSALTD,KDS Accessories Limited,Engineering,Equity,10,2.2,21.727272727272723,28.91,2026-12-20
+KEYACOSMET,Keya Cosmetics Ltd.,PharmaChem,Equity,10,0.21,19.523809523809522,0.23,2026-12-20
+KOHINOOR,Kohinoor Chemical Company (Bangladesh) PLC.,PharmaChem,Equity,10,17.68,25.780542986425342,71.01,2026-12-20
+KPCL,Khulna Power Company Limited,FuelPower,Equity,10,0.29,35.862068965517246,19.03,2026-12-20
+KPPL,Khulna Printing & Packaging Limited,PaperPrint,Equity,10,-3.1,0.0,-1.86,2026-12-20
+KTL,Kattali Textile Limited,Textile,Equity,10,-0.84,0.0,15.02,2026-12-20
+LANKABAFIN,LankaBangla Finance PLC.,Financial In,Equity,10,0.51,27.058823529411764,18.32,2026-12-20
+LEGACYFOOT,Legacy Footwear Ltd.,Tannery,Equity,10,0.05,1262.0,11.21,2026-12-20
+LHB,LafargeHolcim Bangladesh PLC.,Cement,Equity,10,4.4,11.295454545454545,16.41,2026-12-20
+LIBRAINFU,Libra Infusions Limited,PharmaChem,Equity,10,0.15,3840.666666666667,1261.0,2026-12-20
+LINDEBD,Linde Bangladesh Limited,FuelPower,Equity,10,22.6,27.8716814159292,210.25,2026-12-20
+LOVELLO,Taufika Foods and Lovello Ice-cream PLC,FoodAllied,Equity,10,1.65,28.545454545454547,12.01,2026-12-20
+LRBDL,Lub-rref (Bangladesh) Limited,FuelPower,Equity,10,-4.56,0.0,32.72,2026-12-20
+LRGLOBMF1,LR Global Bangladesh Mutual Fund One,MutFund,Equity,10,0.29,14.137931034482758,10.47,2026-12-20
+MAGURAPLEX,Magura Multiplex PLC.,PaperPrint,Equity,10,3.6,19.805555555555554,74.79,2026-12-20
+MAKSONSPIN,Maksons Spinning Mills PLC.,Textile,Equity,10,-3.69,0.0,12.29,2026-12-20
+MALEKSPIN,Malek Spinning Mills PLC.,Textile,Equity,10,7.41,10.674763832658568,60.63,2026-12-20
+MARICO,Marico Bangladesh Limited,PharmaChem,Equity,10,206.09,12.367897520500753,92.02,2026-12-20
+MATINSPINN,Matin Spinning Mills PLC,Textile,Equity,10,6.36,31.90251572327044,70.69,2026-12-20
+MBL1STMF,MBL 1st Mutual Fund,MutFund,Equity,10,0.42,18.333333333333336,10.47,2026-12-20
+MEGCONMILK,Meghna Condensed Milk Industries Ltd.,FoodAllied,Equity,10,-10.05,0.0,-16.15,2026-12-20
+MEGHNACEM,Meghna Cement Mills PLC.,Cement,Equity,10,-36.58,0.0,-1.7,2026-12-20
+MEGHNAINS,Meghna Insurance PLC.,Insurance,Equity,10,1.35,26.222222222222218,14.29,2026-12-20
+MEGHNALIFE,Meghna Life Insurance PLC,Insurance,Equity,10,0.0,0.0,34.78,2026-12-20
+MEGHNAPET,Meghna Pet Industries Ltd.,FoodAllied,Equity,10,-2.75,0.0,70.43,2026-12-20
+MERCANBANK,Mercantile Bank PLC.,Bank,Equity,10,1.1,5.909090909090908,24.35,2026-12-20
+MERCINS,Mercantile Islami Insurance PLC,Insurance,Equity,10,1.65,26.666666666666668,21.7,2026-12-20
+METROSPIN,Metro Spinning Ltd.,Textile,Equity,10,-1.98,0.0,3.96,2026-12-20
+MHSML,Mozaffar Hossain Spinning Mills Ltd.,Textile,Equity,10,0.72,25.27777777777778,20.41,2026-12-20
+MIDASFIN,MIDAS Financing PLC.,Financial In,Equity,10,-23.4,0.0,-18.66,2026-12-20
+MIDLANDBNK,Midland Bank PLC.,Bank,Equity,10,1.25,14.319999999999999,15.9,2026-12-20
+MIRACLEIND,Miracle Industries Ltd.,Misc,Equity,10,-2.3,0.0,11.32,2026-12-20
+MIRAKHTER,Mir Akhter Hossain Limited,Engineering,Equity,10,1.72,15.63953488372093,51.51,2026-12-20
+MITHUNKNIT,Mithun Knitting and Dyeing Ltd.,Textile,Equity,10,0.0,0.0,0.0,2026-12-20
+MJLBD,MJL Bangladesh PLC.,FuelPower,Equity,10,11.36,7.544014084507043,54.06,2026-12-20
+MLDYEING,M.L. Dyeing Limited,Textile,Equity,10,0.02,615.0,13.3,2026-12-20
+MONNOAGML,Monno Agro & General Machinery Limited,Engineering,Equity,10,1.0,251.0,110.86,2026-12-20
+MONNOCERA,Monno Ceramic Industries Ltd.,Ceramic,Equity,10,0.22,308.6363636363637,80.14,2026-12-20
+MONNOFABR,Monno Fabrics Limited,Textile,Equity,10,0.02,900.0,25.39,2026-12-20
+MONOSPOOL,Monospool Bangladesh PLC,PaperPrint,Equity,10,3.76,26.914893617021278,45.05,2026-12-20
+MPETROLEUM,Meghna Petroleum PLC.,FuelPower,Equity,10,61.39,3.2725199543899657,278.51,2026-12-20
+MTBPBOND,Mutual Trust Bank Perpetual Bond,CorpBond,Debt,1000000,0.0,0.0,0.0,2026-12-20
+MTB,Mutual Trust Bank PLC,Bank,Equity,10,3.14,3.7579617834394905,28.11,2026-12-20
+NAHEEACP,Nahee Aluminum Composite Panel PLC.,Engineering,Equity,10,0.71,52.11267605633803,12.55,2026-12-20
+NATLIFEINS,National Life Insurance PLC,Insurance,Equity,10,3.7,27.62162162162162,59.87,2026-12-20
+NAVANACNG,Navana CNG Limited,Engineering,Equity,10,0.1,216.99999999999997,30.79,2026-12-20
+NAVANAPHAR,Navana Pharmaceuticals PLC,PharmaChem,Equity,10,4.54,13.370044052863436,45.29,2026-12-20
+NBL,National Bank PLC.,Bank,Equity,10,-7.55,0.0,-7.37,2026-12-20
+NCCBANK,National Credit and Commerce Bank PLC.,Bank,Equity,10,4.29,3.682983682983683,27.2,2026-12-20
+NCCBLMF1,NCCBL Mutual Fund-1,MutFund,Equity,10,0.61,10.491803278688526,10.97,2026-12-20
+NEWLINE,New Line Clothings Limited,Textile,Equity,10,1.63,2.699386503067485,24.02,2026-12-20
+NFML,National Feed Mill Limited,Misc,Equity,10,0.03,480.00000000000006,11.09,2026-12-20
+NHFIL,National Housing Finance PLC,Financial In,Equity,10,0.74,38.78378378378378,17.06,2026-12-20
+NITOLINS,Nitol Insurance PLC.,Insurance,Equity,10,1.93,29.378238341968913,31.3,2026-12-20
+NORTHERN,Northern Jute Manufacturing Co. Ltd.,Jute,Equity,10,11.33,7.740511915269197,81.66,2026-12-20
+NORTHRNINS,Northern Islami Insurance PLC.,Insurance,Equity,10,1.68,23.03571428571429,25.48,2026-12-20
+NPOLYMER,National Polymer Industries PLC.,Engineering,Equity,10,0.07,425.71428571428567,29.65,2026-12-20
+NRBBANK,NRB Bank PLC.,Bank,Equity,0,0.11,57.27272727272727,12.66,2026-12-20
+NRBCBANK,NRBC Bank PLC.,Bank,Equity,10,0.16,51.875,16.74,2026-12-20
+NTC,National Tea Company Ltd.,FoodAllied,Equity,10,-107.49,0.0,-155.69,2026-12-20
+NTLTUBES,National Tubes Limited,Engineering,Equity,10,1.72,33.8953488372093,137.61,2026-12-20
+NURANI,Nurani Dyeing & Sweater Limited,Textile,Equity,10,-0.41,0.0,11.23,2026-12-20
+OAL,Olympic Accessories Limited,Engineering,Equity,10,-0.75,0.0,9.5,2026-12-20
+OIMEX,Oimex Electrode Limited,Engineering,Equity,10,0.78,19.615384615384617,3.52,2026-12-20
+OLYMPIC,Olympic Industries PLC.,FoodAllied,Equity,10,10.0,14.209999999999999,69.35,2026-12-20
+ONEBANKPLC,One Bank PLC,Bank,Equity,10,0.28,27.857142857142854,22.46,2026-12-20
+ORIONINFU,Orion Infusion Ltd.,PharmaChem,Equity,10,1.72,106.74418604651163,16.02,2026-12-20
+ORIONPHARM,Orion Pharma Ltd.,PharmaChem,Equity,10,-1.77,0.0,86.09,2026-12-20
+PADMALIFE,Padma Islami Life Insurance Limited,Insurance,Equity,10,0.0,0.0,0.0,2026-12-20
+PADMAOIL,Padma Oil PLC.,FuelPower,Equity,10,57.3,3.1832460732984296,274.86,2026-12-20
+PARAMOUNT,Paramount Insurance PLC.,Insurance,Equity,10,2.19,29.817351598173516,28.16,2026-12-20
+PDL,Pacific Denims Limited,Textile,Equity,10,0.12,38.33333333333333,13.58,2026-12-20
+PENINSULA,The Peninsula Chittagong PLC,TravelLeisur,Equity,10,0.06,343.33333333333337,27.9,2026-12-20
+PEOPLESINS,Peoples Insurance PLC.,Insurance,Equity,10,4.19,15.250596658711215,37.95,2026-12-20
+PF1STMF,Phoenix Finance 1st Mutual Fund,MutFund,Equity,10,1.64,6.097560975609756,8.84,2026-12-20
+PHARMAID,Pharma Aids Limited,PharmaChem,Equity,10,28.05,17.05169340463458,163.31,2026-12-20
+PHENIXINS,Phoenix Insurance PLC.,Insurance,Equity,10,2.02,24.455445544554454,33.85,2026-12-20
+PHOENIXFIN,Phoenix Finance and Investments Ltd.,Financial In,Equity,10,-20.45,0.0,-102.46,2026-12-20
+PHPMF1,PHP First Mutual Fund,MutFund,Equity,10,-2.5,0.0,7.52,2026-12-20
+PIONEERINS,Pioneer Insurance PLC,Insurance,Equity,10,4.57,14.310722100656456,46.97,2026-12-20
+PLFSL,Peoples Leasing and Fin. Services Ltd.,Financial In,Equity,10,-12.81,0.0,-155.15,2026-12-20
+POPULAR1MF,Popular Life First Mutual Fund,MutFund,Equity,10,-2.38,0.0,7.63,2026-12-20
+POPULARLIF,Popular Life Insurance Co. Ltd.,Insurance,Equity,10,1.47,35.91836734693877,78.1,2026-12-20
+POWERGRID,Power Grid Company of Bangladesh Ltd.,FuelPower,Equity,10,-2.3,0.0,139.29,2026-12-20
+PRAGATIINS,Pragati Insurance PLC.,Insurance,Equity,10,5.31,14.274952919020716,57.36,2026-12-20
+PRAGATILIF,Pragati Life Insurance PLC.,Insurance,Equity,10,0.0,0.0,22.64,2026-12-20
+PREMIERBAN,The Premier Bank PLC.,Bank,Equity,10,-8.05,0.0,13.59,2026-12-20
+PREMIERCEM,Premier Cement Mills PLC,Cement,Equity,10,1.29,28.372093023255815,64.5,2026-12-20
+PREMIERLEA,Premier Leasing & Finance Limited,Financial In,Equity,10,-21.98,0.0,-96.38,2026-12-20
+PRIME1ICBA,Prime Bank 1st ICB AMCL Mutual Fund,MutFund,Equity,10,1.17,5.2991452991453,8.79,2026-12-20
+PRIMEBANK,Prime Bank PLC.,Bank,Equity,10,7.84,4.298469387755103,40.0,2026-12-20
+PRIMEFIN,Prime Finance & Investment Ltd.,Financial In,Equity,10,-5.53,0.0,1.46,2026-12-20
+PRIMEINSUR,Prime Islami Insurance PLC,Insurance,Equity,10,1.98,25.757575757575758,22.76,2026-12-20
+PRIMELIFE,Prime Islami Life Insurance Ltd.,Insurance,Equity,10,0.0,0.0,0.0,2026-12-20
+PRIMETEX,Prime Textile Spinning Mills Limited,Textile,Equity,10,-8.05,0.0,64.83,2026-12-20
+PROGRESLIF,Progressive Life Insurance Co. Ltd.,Insurance,Equity,10,0.0,0.0,0.0,2026-12-20
+PROVATIINS,Provati Insurance PLC.,Insurance,Equity,10,1.73,32.48554913294798,22.45,2026-12-20
+PTL,Paramount Textile PLC.,Textile,Equity,10,6.48,11.265432098765432,43.89,2026-12-20
+PUBALIBANK,Pubali Bank PLC.,Bank,Equity,10,8.38,6.264916467780429,54.32,2026-12-20
+PURABIGEN,Purabi Gen. Insurance Company Ltd.,Insurance,Equity,10,1.21,26.859504132231407,14.29,2026-12-20
+QUASEMIND,Quasem Industries Ltd.,Engineering,Equity,10,1.04,37.21153846153846,29.06,2026-12-20
+QUEENSOUTH,Queen South Textile Mills Limited,Textile,Equity,10,0.2,66.5,15.82,2026-12-20
+RAHIMAFOOD,Rahima Food Corporation Limited,FoodAllied,Equity,10,0.56,128.57142857142856,9.43,2026-12-20
+RAHIMTEXT,Rahim Textile Mills PLC.,Textile,Equity,10,1.29,132.015503875969,25.83,2026-12-20
+RAKCERAMIC,RAK Ceramics (Bangladesh) Limited,Ceramic,Equity,10,-0.93,0.0,15.3,2026-12-20
+RANFOUNDRY,Rangpur Foundry Ltd.,Engineering,Equity,10,3.86,36.968911917098445,35.09,2026-12-20
+RDFOOD,Rangpur Dairy & Food Products Ltd.,FoodAllied,Equity,10,0.61,38.68852459016394,16.92,2026-12-20
+RECKITTBEN,Reckitt Benckiser (Bangladesh) PLC,PharmaChem,Equity,10,172.93,18.266928815127507,187.58,2026-12-20
+REGENTTEX,Regent Textile Mills Limited,Textile,Equity,10,-1.62,0.0,26.52,2026-12-20
+RELIANCE1,Reliance One the first scheme of Reliance Insurance Mutual Fund,MutFund,Equity,10,1.15,10.608695652173914,11.62,2026-12-20
+RELIANCINS,Reliance Insurance PLC.,Insurance,Equity,10,8.42,11.923990498812353,78.95,2026-12-20
+RENATA,Renata PLC,PharmaChem,Equity,10,19.36,22.88739669421488,305.49,2026-12-20
+RENWICKJA,Renwick Jajneswar & Co (Bd) Ltd.,Engineering,Equity,10,-7.76,0.0,-105.59,2026-12-20
+REPUBLIC,Republic Insurance PLC.,Insurance,Equity,10,1.88,22.872340425531917,19.7,2026-12-20
+RINGSHINE,Ring Shine Textiles Limited,Textile,Equity,10,-3.06,0.0,-8.03,2026-12-20
+ROBI,Robi Axiata PLC.,Telecom,Equity,10,1.79,17.262569832402235,13.34,2026-12-20
+RSRMSTEEL,Ratanpur Steel Re-Rolling Mills Limited,Engineering,Equity,10,-3.75,0.0,44.94,2026-12-20
+RUNNERAUTO,Runner Automobiles PLC,Engineering,Equity,10,0.9,62.11111111111111,66.7,2026-12-20
+RUPALIBANK,Rupali Bank PLC.,Bank,Equity,10,0.14,110.71428571428571,35.02,2026-12-20
+RUPALIINS,Rupali Insurance Company Ltd.,Insurance,Equity,10,1.02,30.0,20.41,2026-12-20
+RUPALILIFE,Rupali Life Insurance PLC,Insurance,Equity,10,0.0,0.0,0.0,2026-12-20
+SAFKOSPINN,Safko Spinnings Mills Ltd.,Textile,Equity,10,-7.52,0.0,-4.5,2026-12-20
+SAIFPOWER,SAIF Powertec Limited,ServRealEst,Equity,10,0.7,9.428571428571429,17.01,2026-12-20
+SAIHAMCOT,Saiham Cotton Mills PLC.,Textile,Equity,10,1.03,24.368932038834952,38.67,2026-12-20
+SAIHAMTEX,Saiham Textile Mills PLC.,Textile,Equity,10,0.29,213.79310344827587,43.39,2026-12-20
+SALAMCRST,S. Alam Cold Rolled Steels Ltd.,Engineering,Equity,10,0.49,25.306122448979593,18.55,2026-12-20
+SALVO,Salvo Organic Industries PLC.,PharmaChem,Equity,10,0.58,51.724137931034484,16.57,2026-12-20
+SAMATALETH,Samata Leather Complex Ltd.,Tannery,Equity,10,-0.02,0.0,14.35,2026-12-20
+SAMORITA,Samorita Hospital Limited,ServRealEst,Equity,10,0.62,185.0,48.39,2026-12-20
+SANDHANINS,Sandhani Life Insurance Company Ltd.,Insurance,Equity,10,1.2,20.083333333333336,18.0,2026-12-20
+SAPORTL,Summit Alliance Port Limited,ServRealEst,Equity,10,2.85,21.29824561403509,35.67,2026-12-20
+SAVAREFR,Savar Refractories Limited,Misc,Equity,10,-4.86,0.0,90.66,2026-12-20
+SBACBANK,SBAC Bank PLC.,Bank,Equity,10,0.01,610.0,13.61,2026-12-20
+SEAPEARL,Sea Pearl Beach Resort & Spa Limited,TravelLeisur,Equity,10,-2.46,0.0,15.28,2026-12-20
+SEMLFBSLGF,SEML FBLSL Growth Fund,MutFund,Equity,10,-0.01,0.0,9.1,2026-12-20
+SEMLIBBLSF,SEML IBBL Shariah Fund,MutFund,Equity,10,0.49,15.918367346938776,10.0,2026-12-20
+SHAHJABANK,Shahjalal Islami Bank PLC.,Bank,Equity,10,3.31,5.407854984894259,23.07,2026-12-20
+SHARPIND,Sharp Industries PLC,Textile,Equity,10,0.11,131.8181818181818,10.08,2026-12-20
+SHASHADNIM,Shasha Denims PLC.,Textile,Equity,10,1.57,16.81528662420382,41.84,2026-12-20
+SHEPHERD,Shepherd Industries PLC,Textile,Equity,10,0.04,320.0,13.41,2026-12-20
+SHURWID,Shurwid Industries Limited,Engineering,Equity,10,1.38,3.2608695652173916,12.21,2026-12-20
+SHYAMPSUG,Shyampur Sugar Mills Ltd.,FoodAllied,Equity,10,-50.77,0.0,-1310.44,2026-12-20
+SIBL,Social Islami Bank PLC.,Bank,Equity,10,-0.89,0.0,18.15,2026-12-20
+SICL,Sikder Insurance PLC.,Insurance,Equity,10,1.28,38.671875,12.28,2026-12-20
+SILCOPHL,Silco Pharmaceuticals Limited,PharmaChem,Equity,10,0.41,37.80487804878049,23.02,2026-12-20
+SILVAPHL,Silva Pharmaceuticals Limited,PharmaChem,Equity,10,-0.97,0.0,15.48,2026-12-20
+SIMTEX,Simtex Industries PLC.,Textile,Equity,10,1.25,26.880000000000003,22.72,2026-12-20
+SINGERBD,Singer Bangladesh Limited,Engineering,Equity,10,-22.56,0.0,1.69,2026-12-20
+SINOBANGLA,Sinobangla Industries Ltd.,Misc,Equity,10,1.27,42.67716535433071,26.39,2026-12-20
+SIPLC,Sena Insurance PLC,Insurance,Equity,10,5.17,32.475822050290134,28.58,2026-12-20
+SKTRIMS,SK Trims & Industries Limited,Misc,Equity,10,0.54,24.074074074074073,15.65,2026-12-20
+SONALIANSH,Sonali Aansh Industries Limited,Jute,Equity,10,8.87,20.76662908680947,202.0,2026-12-20
+SONALILIFE,Sonali Life Insurance PLC,Insurance,Equity,10,1.62,47.34567901234568,32.15,2026-12-20
+SONALIPAPR,Sonali Paper & Board Mills Ltd.,PaperPrint,Equity,10,7.34,25.435967302452315,153.96,2026-12-20
+SONARBAINS,Sonar Bangla Insurance Ltd.,Insurance,Equity,10,0.69,60.28985507246377,20.02,2026-12-20
+SONARGAON,Sonargaon Textiles Ltd.,Textile,Equity,10,-0.8,0.0,18.35,2026-12-20
+SOUTHEASTB,Southeast Bank PLC,Bank,Equity,10,2.51,4.581673306772909,25.74,2026-12-20
+SPCERAMICS,Shinepukur Ceramics PLC.,Ceramic,Equity,10,0.16,205.625,31.22,2026-12-20
+SPCL,Shahjibazar Power Co. Ltd.,FuelPower,Equity,10,2.53,24.1501976284585,39.25,2026-12-20
+SQUARETEXT,Square Textiles PLC.,Textile,Equity,10,4.5,13.777777777777779,57.16,2026-12-20
+SQURPHARMA,Square Pharmaceuticals PLC.,PharmaChem,Equity,10,31.24,6.76056338028169,178.99,2026-12-20
+SSSTEEL,S. S. Steel Limited,Engineering,Equity,10,0.17,29.41176470588235,21.69,2026-12-20
+STANCERAM,Standard Ceramic Industries Ltd.,Ceramic,Equity,10,-23.02,0.0,-37.84,2026-12-20
+STANDARINS,Standard Insurance PLC.,Insurance,Equity,10,2.42,21.280991735537192,22.15,2026-12-20
+STANDBANKL,Standard Islami Bank PLC.,Bank,Equity,10,0.72,5.833333333333334,16.94,2026-12-20
+STYLECRAFT,Stylecraft Limited,Textile,Equity,10,-0.34,0.0,4.28,2026-12-20
+SUMITPOWER,Summit Power Limited,FuelPower,Equity,10,0.38,47.368421052631575,40.57,2026-12-20
+SUNLIFEINS,Sunlife Insurance Company Limited,Insurance,Equity,10,0.0,0.0,0.0,2026-12-20
+TAKAFULINS,Takaful Islami Insurance PLC,Insurance,Equity,10,1.21,40.082644628099175,18.44,2026-12-20
+TALLUSPIN,Tallu Spinning Mills Ltd.,Textile,Equity,10,-2.84,0.0,10.51,2026-12-20
+TAMIJTEX,Tamijuddin Textile Mills PLC,Textile,Equity,10,6.71,16.1698956780924,102.79,2026-12-20
+TECHNODRUG,Techno Drugs Ltd.,PharmaChem,Equity,10,1.76,21.306818181818183,30.58,2026-12-20
+TILIL,Trust Islami Life Insurance PLC.,Insurance,Equity,10,0.2,221.49999999999997,12.13,2026-12-20
+TITASGAS,Titas Gas Transmission and Distribution PLC.,FuelPower,Equity,10,-7.8,0.0,90.13,2026-12-20
+TOSRIFA,Tosrifa Industries PLC.,Textile,Equity,10,0.75,27.46666666666667,31.52,2026-12-20
+TRUSTB1MF,Trust Bank 1st Mutual Fund,MutFund,Equity,10,-1.96,0.0,8.16,2026-12-20
+TRUSTBANK,Trust Bank PLC.,Bank,Equity,10,3.38,3.9644970414201186,28.52,2026-12-20
+TUNGHAI,Tung Hai Knitting & Dyeing Limited,Textile,Equity,10,-0.42,0.0,-6.18,2026-12-20
+UCB,United Commercial Bank PLC,Bank,Equity,10,0.15,58.0,25.71,2026-12-20
+UNILEVERCL,Unilever Consumer Care Limited,FoodAllied,Equity,10,41.21,41.06284882310119,116.3,2026-12-20
+UNIONBANK,Union Bank PLC.,Bank,Equity,10,1.57,0.9554140127388535,15.82,2026-12-20
+UNIONCAP,Union Capital Limited,Financial In,Equity,10,-2.46,0.0,-65.49,2026-12-20
+UNIONINS,Union Insurance PLC.,Insurance,Equity,10,1.9,28.05263157894737,19.23,2026-12-20
+UNIQUEHRL,Unique Hotel & Resorts PLC,TravelLeisur,Equity,10,5.18,7.4903474903474905,93.91,2026-12-20
+UNITEDFIN,United Finance PLC.,Financial In,Equity,10,1.06,16.32075471698113,17.9,2026-12-20
+UNITEDINS,United Insurance Company Ltd.,Insurance,Equity,10,3.46,17.514450867052023,31.04,2026-12-20
+UPGDCL,United Power Generation & Distribution Company Ltd.,FuelPower,Equity,10,20.66,5.21297192642788,73.89,2026-12-20
+USMANIAGL,Usmania Glass Sheet Factory Limited,Misc,Equity,10,-5.34,0.0,64.73,2026-12-20
+UTTARABANK,Uttara Bank PLC.,Bank,Equity,10,6.08,3.7828947368421053,31.95,2026-12-20
+UTTARAFIN,Uttara Finance and Investments Limited,Financial In,Equity,10,9.45,1.142857142857143,62.45,2026-12-20
+VAMLBDMF1,Vanguard AML BD Finance Mutual Fund One,MutFund,Equity,10,-0.1,0.0,9.55,2026-12-20
+VAMLRBBF,Vanguard AML Rupali Bank Balanced Fund,MutFund,Equity,10,-0.37,0.0,8.38,2026-12-20
+VFSTDL,VFS Thread Dyeing Limited,Textile,Equity,10,0.09,145.55555555555554,20.34,2026-12-20
+WALTONHIL,Walton Hi-Tech Industries PLC,Engineering,Equity,10,33.75,9.282962962962964,381.26,2026-12-20
+WATACHEM,Wata Chemicals Limited,PharmaChem,Equity,10,0.74,244.5945945945946,61.09,2026-12-20
+WMSHIPYARD,Western Marine Shipyard Limited,Engineering,Equity,10,-0.02,0.0,16.16,2026-12-20
+YPL,Yeakin Polymer Limited,Engineering,Equity,10,-0.55,0.0,11.12,2026-12-20
+ZAHEENSPIN,Zaheen Spinning PLC.,Textile,Equity,10,-0.55,0.0,3.39,2026-12-20
+ZAHINTEX,Zahintex Industries Limited,Textile,Equity,10,-2.58,0.0,10.01,2026-12-20
+ZEALBANGLA,Zeal Bangla Sugar Mills Ltd.,FoodAllied,Equity,10,-78.87,0.0,-1139.19,2026-12-20

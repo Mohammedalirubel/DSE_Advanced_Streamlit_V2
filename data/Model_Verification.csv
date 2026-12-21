@@ -1,0 +1,10 @@
+Horizon,Model,Expected_Features,Actual_Features,Feature_Order_Matches,Trained_Trees,Beats_Validation_Baseline
+1,XGBoost,92,92,True,131,True
+5,LightGBM,92,92,True,91,True
+10,XGBoost,92,92,True,173,True
+20,LightGBM,92,92,True,83,True
+30,LightGBM,92,92,True,69,True
+60,XGBoost,92,92,True,109,True
+120,LightGBM,92,92,True,35,True
+180,LightGBM,92,92,True,54,True
+252,LightGBM,92,92,True,23,False
