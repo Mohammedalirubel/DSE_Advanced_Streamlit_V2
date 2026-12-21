@@ -1,0 +1,45 @@
+name: DSE after-close update
+on:
+  schedule:
+    - cron: '40 10 * * 0-4'
+  workflow_dispatch:
+    inputs:
+      financials:
+        description: Refresh all company financial snapshots
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: dse-market-refresh
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install updater dependencies
+        run: pip install -r requirements-update.txt
+      - name: Refresh DSE data
+        env:
+          REFRESH_FINANCIALS: ${{ inputs.financials }}
+        run: |
+          if [ "$REFRESH_FINANCIALS" = "true" ] || { [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=Asia/Dhaka date +%u)" = "7" ]; }; then
+            python auto_update.py --financials
+          else
+            python auto_update.py
+          fi
+      - name: Commit refreshed market data
+        run: |
+          git config user.name "DSE data updater"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh DSE market data"
+            git push
+          fi
