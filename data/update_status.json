@@ -1,7 +1,7 @@
 {
-  "attempted_at": "2026-12-23T23:32:07.831563+06:00",
-  "previous_price_date": "2026-12-22",
-  "price_date": "2026-12-23",
+  "attempted_at": "2026-12-24T23:25:54.240850+06:00",
+  "previous_price_date": "2026-12-23",
+  "price_date": "2026-12-24",
   "models_retrained": false,
   "new_price_rows": 628,
   "secondary_errors": []
